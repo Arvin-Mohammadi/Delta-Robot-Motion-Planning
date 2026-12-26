@@ -43,7 +43,7 @@ Delta Robots are part of the third generation of industrial robots, have evolved
 
 </br>
 
-# Point-to-Point Movement with 5th Degree Polynomial
+# Interpolating 5th Degree Polynomial
 
 </br>
 
@@ -75,7 +75,7 @@ This representation allows for smooth and controlled joint variable interpolatio
 
 </br>
 
-# Point-to-Point Movement with 7th Degree Polynomial
+# Interpolating 7th Degree Polynomial
 
 </br>
 
